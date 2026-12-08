@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Direktori Instagram Satuan Pendidikan – Cabdin Pendidikan Wilayah Sampang</title>
+<meta name="claude:search" content="Direktori akun Instagram resmi 19 SMA, SMK, dan SLB negeri di Kabupaten Sampang, Jawa Timur. Pengunjung bisa mencari sekolah, menyaring berdasarkan jenjang atau kecamatan, lalu membuka akun Instagram. Tampilan kartu bersih berwarna biru dan emas, seperti katalog atau daftar kontak sekolah.">
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--text:#14213d;--muted:#5b6784;--line:#dfe5f0;--primary:#1d4ed8;--primary-ink:#fff;--accent:#f4b942;--chip:#e8eefc;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--text:#eaf0ff;--muted:#9aa7c7;--line:#26314f;--primary:#6c95ff;--primary-ink:#0e1424;--chip:#1f2b4a}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--text:#eaf0ff;--muted:#9aa7c7;--line:#26314f;--primary:#6c95ff;--primary-ink:#0e1424;--chip:#1f2b4a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 40px}
+header{background:linear-gradient(135deg,var(--primary),#0b2a8a);color:#fff;border-radius:20px;padding:28px 24px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:var(--accent);opacity:.25}
+header small{letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:600}
+h1{margin:6px 0 4px;font-size:clamp(1.4rem,4.5vw,2rem);line-height:1.2}
+header p{margin:0;opacity:.9;max-width:560px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.stat{background:rgba(255,255,255,.15);border-radius:12px;padding:8px 14px;font-size:.85rem}
+.stat b{font-size:1.2rem;display:block}
+.tools{margin:20px 0 14px;display:grid;gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+input{flex:1 1 220px}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--chip);color:var(--text);padding:7px 14px;border-radius:999px;font-weight:600;font-size:.85rem}
+.chip[aria-pressed="true"]{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
+.count{color:var(--muted);font-size:.85rem;margin:4px 2px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.name{font-weight:700;font-size:1.02rem}
+.kec{color:var(--muted);font-size:.85rem}
+.badge{font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent);color:#3a2a00;white-space:nowrap}
+.handle{color:var(--muted);font-size:.85rem;word-break:break-all}
+.btn{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:6px;text-decoration:none;font-weight:700;background:var(--primary);color:var(--primary-ink);padding:10px 14px;border-radius:12px}
+.btn.off{background:var(--chip);color:var(--muted);cursor:default}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:.9rem}
+footer a{color:var(--primary);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<small>Cabang Dinas Pendidikan Prov. Jatim · Wilayah Sampang</small>
+<h1>Direktori Instagram Satuan Pendidikan</h1>
+<p>Temukan dan ikuti akun Instagram resmi SMA, SMK, dan SLB Negeri di Kabupaten Sampang.</p>
+<div class="stats"><div class="stat"><b id="sTotal">0</b>Satuan pendidikan</div><div class="stat"><b id="sAktif">0</b>Akun terdata</div></div>
+</header>
+
+<div class="tools">
+<div class="row">
+<input id="q" type="search" placeholder="Cari nama sekolah atau kecamatan…" aria-label="Cari sekolah">
+<select id="kec" aria-label="Filter kecamatan"><option value="">Semua kecamatan</option></select>
+</div>
+<div class="row" id="chips">
+<button class="chip" data-v="" aria-pressed="true">Semua</button>
+<button class="chip" data-v="SMA" aria-pressed="false">SMA</button>
+<button class="chip" data-v="SMK" aria-pressed="false">SMK</button>
+<button class="chip" data-v="SLB" aria-pressed="false">SLB</button>
+</div>
+</div>
+<div class="count" id="count"></div>
+<div class="grid" id="grid"></div>
+
+<footer>
+<p>🇮🇩📚📲 Yuk Follow, Like &amp; Komen ya Bapak/Ibu 🙏<br>👉 <a href="https://www.instagram.com/cabdin_sampang/" target="_blank" rel="noopener">@cabdin_sampang</a></p>
+</footer>
+</div>
+<script>
+var D=[
+[1,"SLBN Banyuates","SLB","Negeri","Banyuates","slbnbanyuates"],
+[2,"SLBN Sampang","SLB","Negeri","Sampang","slbnsampang"],
+[3,"SMAN 1 Banyuates","SMA","Negeri","Banyuates","sman1banyuates"],
+[4,"SMAN 1 Kedungdung","SMA","Negeri","Kedungdung","sman1kedungdung_sampang"],
+[5,"SMAN 1 Ketapang","SMA","Negeri","Ketapang","sman_1_ketapang"],
+[6,"SMAN 1 Omben","SMA","Negeri","Omben","smknegeri1omben"],
+[7,"SMAN 1 Sampang","SMA","Negeri","Sampang","smansa1.sampang"],
+[8,"SMAN 1 Sreseh","SMA","Negeri","Sreseh",""],
+[9,"SMAN 1 Torjun","SMA","Negeri","Torjun","sman1torjun"],
+[10,"SMAN 2 Sampang","SMA","Negeri","Sampang","hits.smadaspg"],
+[11,"SMAN 3 Sampang","SMA","Negeri","Sampang","smaga_sampang_official"],
+[12,"SMAN 4 Sampang","SMA","Negeri","Sampang","sman4sampangofficial"],
+[13,"SMKN 1 Jrengik","SMK","Negeri","Jrengik","jrengiksmkn1"],
+[14,"SMKN 1 Omben","SMK","Negeri","Omben","smknegeri1omben"],
+[15,"SMKN 1 Robatal","SMK","Negeri","Robatal","smkn1_robatal"],
+[16,"SMKN 1 Sampang","SMK","Negeri","Sampang","smkn1sampangofficial"],
+[17,"SMKN 1 Tambelangan","SMK","Negeri","Tambelangan","smeknetaofficial"],
+[18,"SMKN 2 Sampang","SMK","Negeri","Sampang","smekda.squad"],
+[19,"SMKN 3 Sampang","SMK","Negeri","Sampang","smkn3sampang"]
+];
+var bentuk="",$=function(i){return document.getElementById(i)};
+var kecs=D.map(function(d){return d[4]}).filter(function(v,i,a){return a.indexOf(v)===i}).sort();
+kecs.forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=k;$("kec").appendChild(o)});
+$("sTotal").textContent=D.length;
+$("sAktif").textContent=D.filter(function(d){return d[5]}).length;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){
+var q=$("q").value.trim().toLowerCase(),k=$("kec").value;
+var list=D.filter(function(d){return(!bentuk||d[2]===bentuk)&&(!k||d[4]===k)&&(!q||(d[1]+" "+d[4]).toLowerCase().indexOf(q)>-1)});
+$("count").textContent=list.length+" satuan pendidikan ditampilkan";
+$("grid").innerHTML=list.length?list.map(function(d){
+var btn=d[5]?'<a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/'+esc(d[5])+'/">Buka Instagram ↗</a>':'<span class="btn off">Akun belum tersedia</span>';
+return'<div class="card"><div class="top"><div><div class="name">'+esc(d[1])+'</div><div class="kec">Kec. '+esc(d[4])+' · '+esc(d[3])+'</div></div><span class="badge">'+d[2]+'</span></div><div class="handle">'+(d[5]?'@'+esc(d[5]):'Belum ada data akun')+'</div>'+btn+'</div>'}).join(""):'<div class="empty">Tidak ada hasil yang cocok.</div>';
+}
+$("q").addEventListener("input",render);
+$("kec").addEventListener("change",render);
+$("chips").addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;bentuk=b.dataset.v;[].forEach.call(document.querySelectorAll(".chip"),function(c){c.setAttribute("aria-pressed",c===b)});render()});
+render();
+</script>
+</body>
+</html>
